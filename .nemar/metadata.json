@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Neuma",
-  "description": "Neuma is a multimodal neuromarketing dataset from 42 participants who browsed supermarket advertising brochures and selected the products they intended to buy. It combines EEG, eye tracking, questionnaire responses (demographic, profiling and product-related) and computer mouse data. The dataset supports research on consumer behavior and decision-making.",
-  "methods_description": "Participants viewed a series of supermarket brochures containing various products and were instructed to select the products they intended to buy. EEG, eye tracking and computer mouse data were recorded during the task, and questionnaires were collected.",
+  "description": "Neuma is a multimodal neuromarketing dataset from 42 participants who browsed supermarket advertising brochures and selected the products they intended to buy. Recordings include EEG, eye tracking, questionnaire responses (demographic, profiling and product-related) and computer mouse data. The dataset supports research on consumer behavior and neural and ocular correlates of product selection.",
+  "methods_description": "Participants viewed a series of supermarket brochures containing various products and were instructed to select the products they intended to buy. EEG, eye tracking, mouse activity and questionnaire responses were recorded for each individual.",
   "license": "CC0",
   "dataset_type": "raw",
   "authors": {
@@ -33,12 +33,12 @@
       "term": "consumer behavior"
     },
     {
+      "term": "advertising"
+    },
+    {
       "term": "Decision Making",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D003657"
-    },
-    {
-      "term": "multimodal"
     }
   ],
   "related_identifiers": [
@@ -71,8 +71,8 @@
     ".md",
     ".set",
     ".tsv",
-    ".xlsx",
-    ".yml"
+    ".xlsx"
   ],
-  "source_hash": "4df8bfba9b44d6aa85973259a9c3fb49e38dffd1808f0b1319daa55b15cd05eb"
+  "resource_type_general": "Dataset",
+  "source_hash": "11975ed15849afbac901cb25de3e0a1ccfbfa4fe6e1a16df398854978ba81bf9"
 }
