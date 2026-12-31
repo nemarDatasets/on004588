@@ -6,7 +6,7 @@ The preprocessed version of this dataset can be found here: https://figshare.com
 
 ## NEMAR curation changes
 
-Changes applied to the OpenNeuro source during the NEMAR rehost. The BIDS validator goes from 43 errors + 1850 warnings to 0 errors + 1765 warnings; the residual warnings are recommended-but-missing study-specific fields that cannot be filled without information from the original lab. None of the raw `.set` / `.fdt` binary payloads are modified; every change is to a text sidecar or to the validation-ignore list.
+Changes applied to the OpenNeuro source during the NEMAR rehost. The BIDS validator goes from 43 errors + 1850 warnings to 0 errors + 1765 warnings; the residual warnings are recommended-but-missing study-specific fields that cannot be filled without information from the original lab. None of the raw `.set` / `.fdt` binary payloads are modified; every change is to a text sidecar or to the validation-ignore list, and one damaged row was removed from the event table of sub-S37.
 
 **Dataset description (`dataset_description.json`)**
 - `DatasetType: "raw"` is added so the dataset is validated as raw data rather than a derivative; without it the validator falls through to derivative-rules checks and emits cascading warnings.

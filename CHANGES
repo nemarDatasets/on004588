@@ -1,3 +1,12 @@
+1.0.2 2026-12-30
+  - 84 events.tsv (42 subjects, eeg/ and eye_tracker/): columns event_class, stim_id and stim_category added, taken from the text in value. Onsets, durations, samples and values are unchanged.
+  - sub-S37/eeg/sub-S37_task-unnamed_events.tsv: one damaged row at the end removed (sample 200123, not readable as text).
+  - participants.tsv: the IDs sub-S1, sub-S2, sub-S3, sub-S5 and sub-S6 written with two digits (sub-S01 and so on), as the folders are; no other value changed.
+  - The published participants.tsv and the published event table of sub-S37 are kept byte for byte under sourcedata/ at the same paths.
+  - task-unnamed_events.json: was an empty list; now describes every column.
+  - .bidsignore: the patterns for eye_tracker/ and QuestionnaireResponses/ also cover the folders themselves.
+  - dataset_description.json: DatasetType "raw" added; BIDSVersion 1.8.0 -> 1.11.1; an empty entry removed from ReferencesAndLinks; Version 1.0.0 -> 1.0.2.
+  - README.md: new section "NEMAR curation changes" at the end. No recording changed.
 1.2.0 2023-06-01
   - Minor edits in readme
 1.1.0 2023-06-01
